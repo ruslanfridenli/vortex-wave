@@ -1,6 +1,6 @@
-# Vortex Wave — Sql Lab
+# vortex wave — sql lab
 
-A real SQLite playground in the browser via sql.js WebAssembly: library dataset, query editor with Ctrl+Enter, results table and schema browser.
+a real sqlite playground in the browser via sql.js webassembly: library dataset, query editor with ctrl+enter, results table and schema browser.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A real SQLite playground in the browser via sql.js WebAssembly: library dataset,
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20sql%20(sql.js)-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/vortex-wave/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/vortex-wave/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A real SQLite playground in the browser via sql.js WebAssembly: library dataset,
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Real SQLite engine via sql.js WebAssembly
-- Preloaded library sample database
-- Query editor with Ctrl/Cmd+Enter shortcut
-- Schema browser for all tables
-- Works fully offline after CDN load
-- English/German interface
+- real sqlite engine via sql.js webassembly
+- preloaded library sample database
+- query editor with ctrl/cmd+enter shortcut
+- schema browser for all tables
+- works fully offline after cdn load
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/vortex-wave.git
@@ -40,26 +40,26 @@ cd vortex-wave
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Vortex Wave — Sql Lab
+### vortex wave — sql lab
 
-Ein echter SQLite-Playground im Browser via sql.js WebAssembly: Bibliothek-Datensatz, Query-Editor mit Strg+Enter, Ergebnistabelle und Schema-Browser.
+ein echter sqlite-playground im browser via sql.js webassembly: bibliothek-datensatz, query-editor mit strg+enter, ergebnistabelle und schema-browser.
 
-### Funktionen
+### funktionen
 
-- Echte SQLite-Engine via sql.js WebAssembly
-- Vorgeladene Bibliotheks-Beispieldatenbank
-- Query-Editor mit Strg+Enter
-- Schema-Browser für alle Tabellen
-- Funktioniert nach CDN-Ladung offline
-- Englische/deutsche Oberfläche
+- echte sqlite-engine via sql.js webassembly
+- vorgeladene bibliotheks-beispieldatenbank
+- query-editor mit strg+enter
+- schema-browser für alle tabellen
+- funktioniert nach cdn-ladung offline
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/vortex-wave.git
@@ -67,18 +67,14 @@ cd vortex-wave
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
