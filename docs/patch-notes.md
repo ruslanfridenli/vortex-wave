@@ -216,3 +216,4 @@
 - patch 52 — vortex wave — sql lab
 - patch 58 — vortex wave — sql lab
 - patch 59 — vortex wave — sql lab
+- patch 60 — vortex wave — sql lab
